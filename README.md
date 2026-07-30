@@ -1,6 +1,5 @@
 # Hi, I'm Gaurav 👋
-
-First-year CSE student at NIT Puducherry building full-stack applications and exploring AI/ML.
+CSE student at NIT Puducherry building full-stack applications and exploring AI/ML.
 
 ## What I'm Working On
 
