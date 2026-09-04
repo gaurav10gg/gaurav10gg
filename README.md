@@ -7,10 +7,7 @@ Second-year. I work on the unglamorous half of the stack — APIs, job runners, 
   <a href="https://linkedin.com/in/gaurav10g"><img src="https://img.shields.io/badge/linkedin-gaurav10g-0A66C2?style=flat-square" alt="LinkedIn" /></a>
   <a href="mailto:gauravgjee2025@gmail.com"><img src="https://img.shields.io/badge/email-gauravgjee2025@gmail.com-12110f?style=flat-square" alt="Email" /></a>
 </p>
-```
-ingest → extract → generate → test → deploy
-```
----
+
 ## Now
 ### [Hatch](https://hatchmcp.vercel.app) — founder & engineer
 Turn any API into a hosted MCP server.
